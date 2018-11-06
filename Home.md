@@ -6,43 +6,43 @@ AttackMap
 
 BattleEvent
 
-char
+char- Character info, can change basic attributes like aptitude etc here
 
-charhelp
+charhelp-description of each character on the status screen
 
-charPersonal
+charPersonal- Character personality in the character creation
 
-CheatShopInformation
+CheatShopInformation- Exactly as it sounds xD
 
 comb
 
-Curry
+Curry- list of Curry effects
 
 Database_0
 
 DemoCheckBase
 
-DLC_Delivery_HelpDataBase
+DLC_Delivery_HelpDataBase- Info on DLC 
 
-DLC_DeliveryDataBase
+DLC_DeliveryDataBase- More Info on DLC
 
-DLC_ShopDataBase
+DLC_ShopDataBase- Actual DLC character and info of each, will make page for this
 
-dungeon
+dungeon- list of maps
 
 EffectTableDataBase
 
-Ending
+Ending- list of endings
 
 Enemy_Create_TableDataBase
 
 Enemy_Parameters__TableDataBase
 
-EventCg
+EventCg- Event images, can also find at Memory NPC
 
-EventViewer
+EventViewer- Events from end of chapters, also at Memory NPC
 
-Feature
+Feature- Personality trait added to the bottom of their info on the status screen
 
 FlagList_DebugDataBase
 
@@ -50,19 +50,19 @@ FlagList_DLCDataBase
 
 FlagListDataBase
 
-GE
+GE- List of Geo Panel Effects
 
-Group
+Group- Squad 
 
-GroupHelp
+GroupHelp- Squad Descriptions
 
-HABIT
+HABIT- Innocents
 
 HabitAffinity
 
-HOSPITAL
+HOSPITAL- Hospital Rewards
 
-item
+item- Weapon/item info
 
 itemexchange
 
@@ -78,11 +78,11 @@ ItemWorld_RoomDataBase
 
 JobRank
 
-magic
+magic- Seems to be actual skill and item attack info
 
-Makai
+Makai= Different Netherworlds that appear in Research
 
-Makai_Invader_UniqueDataBase.da
+Makai_Invader_UniqueDataBase.da- Invader info from Item World
 
 Makai_InvaderaDataBase
 
@@ -90,29 +90,29 @@ MakaiEdit_ExteriorPartsDataBase
 
 MakaiEdit_TownEditCategoryDataB
 
-MakaiName
+MakaiName- Name of random Netherworlds that show up during research
 
-MakaiSkillDataBase
+MakaiSkillDataBase- Netherworld effects
 
 MapObjectTableDataBase
 
 MapPartShopItemDataBase
 
-music
+music- list of music in game
 
-name
+name- Think this is the random names that show up on enemies and creating a character
 
 nameplate
 
-news
+news- Netherworld News that scrolls the top of the screen when turned on
 
-OverlordSkill
+OverlordSkill- Overload skills
 
 pirate
 
-Quest
+Quest-Quest info/names
 
-QuestEnemy
+QuestEnemy- enemies that show up during certain quests
 
 RDFloorData
 
@@ -120,21 +120,21 @@ RMDUNGEON
 
 room
 
-saveicon
+saveicon- save icon names
 
 ScreenPosDataBase
 
-senator
+senator- list of senators in the Assembly
 
 senator2
 
-Skill
+Skill- This seems to be stuff with actual Evilities
 
 SkitFlagList
 
 SkitStartCharSetting
 
-SkitViewer
+SkitViewer- different skit names
 
 Sound_BGM_0
 
@@ -148,34 +148,34 @@ Sound_Voice_EN_0
 
 Sound_Voice_JP_0
 
-SPC_Delivery
+SPC_Delivery- dlc things I think
 
-SPC_Shop
+SPC_Shop- ^
 
 StringListDataBase
 
-SugorokuMapSetting
+SugorokuMapSetting- Different settings for Chara World
 
 TextureDataBase
 
-THIEF
+THIEF- Effects used when a thief steals attributes from others
 
-Torture
+Torture- effects of interrogation
 
-TownEditMessageDataBase
+TownEditMessageDataBase- Think these are messages characters say in base when spoken to
 
 TownEtcCenter
 
-TownFuncCharCenter
+TownFuncCharCenter- different NPCs in the base
 
 TownPartyCharCenter
 
 TownTreasureCenter
 
-Trophy
+Trophy- Trophy info
 
-WishDataBase
+WishDataBase- Seems to be the bills for the Assembly
 
 WorldMapHelpDataBase
 
-zukan
+zukan- info from the Bio page from the npc in game

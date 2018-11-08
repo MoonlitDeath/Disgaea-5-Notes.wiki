@@ -1,0 +1,381 @@
+1:Awakened Killia
+2:Tyrant Killidia
+3:Seraphina
+4:Red Magnus
+5:Christo
+6:Usalia
+7:Awakened Usalia
+8:Cursed Usalia
+9:Zeroken
+10:Bloodis
+11:Goldion
+12:Majorita Demon General
+13:Majorita
+14:Void Dark
+15:Void
+16:Liezerota Dark
+17:Liezerota
+18:Usalia's Prinny
+19:Usalia's Father
+20:Usalia's Mother
+21:Panchos
+22:Seraphina's Father
+23:Asagi
+24:Logan Wrestler
+25:Geese Chimera
+26:hedler moth
+27:Erynder Z Shroom
+28:Izuna 9 Tails
+29:Drumdawn 2 Head Dragon
+30:Brave Bear
+31:Beheritas
+32:Nero
+33:Ignis
+34:Vint
+35:Graser
+36:Mundo
+37:Dark
+38:Pleinair
+39:Meaver
+40:Dark Bit
+41:Alfonzo
+42:Prinny Overlord
+43:Dark Killia
+44:Void Dark?
+45:Void Dark?
+46:Unique Dummy
+47:Unique Dummy
+48:Unique Dummy
+49:Seraphina Bunny
+50:Laharl
+51:Etna
+52:Flonne
+53:Sicily
+54:Girl Laharl
+55:Pleinair
+56:Valvatores
+57:Fenrich
+58:Artina
+59:Fuka
+60:Desco
+61:Eminel
+62:Nisa
+63:Mao
+64:Raspberyl
+65:Salvatore
+66:Almaz
+67:Sapphire
+68:Metallica
+69:Adell
+70:Rozalin
+71:Axel
+72:Zetta
+73:Pram
+74:Petta
+75:Overlord Priere
+76:Baal
+77:Pure Flonne
+78:Tyrant Valvatorez
+79:Sister Artina
+80:Dark Rozalin
+81:Ball Bit Red
+82:Ball Bit Blue
+83:Ball Bit Green
+84:Ball Bit Purple
+85:Helper Prinny 1
+86:Helper Prinny 2
+87:Helper Prinny 3
+88:Helper Prinny 4
+89:Helper Prinny 5
+90:Helper Prinny 6
+91:Helper Prinny 7
+92:Helper Prinny 8
+93:Helper Prinny 9
+94:Dummy
+95:Dummy
+96:Dummy
+97:Dummy
+98:Dummy
+:
+99:Fighter
+100:Warrior
+101:Destroyer
+102:Gladiator
+103:Warlord
+104:Battle Master
+105:Lady Fighter
+106:Lady Warrior
+107:Valkyrie
+108:Minerva Lass
+109:Freya
+110:Iron Maiden
+111:Novice Skull
+112:Good Skull
+113:Trained Skull
+114:Professional Skull
+115:Master Skull
+116:Ultimate Skull
+117:Red Mage
+118:Green Mage
+119:Blue Mage
+120:Star Mage
+121:Prism Mage
+122:Galaxy Mage
+123:Fury Fatalist
+124:Fight Artist
+125:Champ of Fighters
+126:Viper Fighter
+127:Lethal Combatant
+128:Boulevard Fighter
+129:Wind Spinner
+130:Thunder Fist
+131:Storm Bringer
+132:Sky Faller
+133:Star Warrior
+134:God Buster
+135:Heretic
+136:Zealot
+137:Martyr
+138:Pilgrim
+139:Farvarshi
+140:Anti-Messiah
+141:Healer
+142:Acolyte
+143:Priest
+144:Bishop
+145:
+146:Saint
+147:Thief
+148:Rogue
+149:Scout
+150:Bandit
+151:Trickster
+152:Master Thief
+153:Maid
+154:Au Pair
+155:Between Maid
+156:Housekeeper
+157:Governess
+158:Maid-of-All-Work
+159:Archer
+160:Hunter
+161:Shooter
+162:Bow Master
+163:Cupid
+164:Freischutz
+165:Gunner
+166:Sniper
+167:Outlaw
+168:Hitman
+169:Bullseye
+170:Desperado
+171:Genin
+172:Chunin
+173:Jounin
+174:Oniwaban
+175:Touryou
+176:Shadow Master
+177:Exorcist
+178:Diabolist
+179:Holy Swordswoman
+180:Battle Maiden
+181:Carnage Princess
+182:Blade Master
+183:Coral Knight
+184:Onyx Knight
+185:Emerald Knight
+186:Sapphire Knight
+187:Ruby Knight
+188:Diamond Knight
+189:Magic Knight
+190:Dark Knight
+191:Rune Knight
+192:Mega Knight
+193:Force Knight
+194:Space Knight
+195:Angel Page
+196:Angel Squire
+197:Angel Knight
+198:Angel Baronet
+199:Angel Champion
+200:Angel Lord
+201:Professor
+202:Sophist
+203:Gray Cells
+204:Mad Parser
+205:Alchemist
+206:Mother Brain
+207:Lightweight
+208:Welterweight
+209:Middleweight
+210:Heavyweight
+211:Gigatonweight
+212:Bigbangweight
+213:Pirate
+214:Raider
+215:Viking
+216:Interceptor
+217:Buccaneer
+218:Jolly Roger
+219:Genius
+220:Sorceress
+221:Sage
+222:Philosopher
+223:Cercatore
+224:Fortuna
+225:Devil Fencer
+226:Abyss Blade
+227:Shadow Knight
+228:Demios
+229:Blaze Ritter
+230:Dark Paladin
+231:Fake
+232:Illusion
+233:Mirage
+234:Fantasm
+235:TRUE
+236:One-and-Only
+237:Angel
+238:Angel Cadet
+239:Angel Soldier
+240:Crusader
+241:Avenger
+242:Paladin
+243:Hanakage
+244:Yukikage
+245:Hoshikage
+246:Tsukikage
+247:Sorakage
+248:Master Kunoichi
+249:Shaman
+250:Witch Doctor
+251:Necromancer
+252:Dark Elder
+253:Purgatory Oracle
+254:Soul Invoker
+309:Pvt. Prinny
+310:Cpt. Prinny
+311:Col. Prinny
+312:Gen. Prinny
+313:Prinny King
+314:Prinny God
+315:Imp
+316:Mischief
+317:Gremlin
+318:Spandule
+319:Idiot
+320:Azazel
+321:Petite Orc
+322:Orc Captain
+323:Head Orc
+324:Orc Master
+325:Orc King
+326:Shadow Orc
+327:Pvt. Rabbit
+328:Cpl. Rabbit
+329:Sgt. Rabbit
+330:Lt. Rabbit
+331:Col. Rabbit
+332:Marshal Rabbit
+333:Pixie
+334:Fairy
+335:Sylph
+336:Dinasy
+337:Nymph
+338:Titania
+339:Green Slime
+340:Red Blob
+341:Blue Gelatin
+342:Ochre Jelly
+343:Grey Ooze
+344:Black Pudding
+345:Catsaber
+346:Warcat
+347:Cait Sith
+348:Grimalkin
+349:Elbaccie
+350:Lord Cat God
+351:Mothman
+352:Messenger
+353:Watcher
+354:Observer
+355:Spy
+356:Unknown
+357:Zombie
+358:Ghoul
+359:Corpse
+360:Ghast
+361:Wight
+362:Zombie King
+363:Eryngi
+364:Matango
+365:Champinion
+366:Fungus
+367:Wonderspore
+368:Eryndom
+369:Alaraune
+370:Nemophila
+371:Pharbitis
+372:Belladonna
+373:Photinia
+374:Parthenocissus
+375:Nekomata
+376:Pao Mao
+377:Tailring
+378:Cath Palug
+379:Ovinig
+380:Bastet
+381:Clio
+382:Euterpe
+383:Thalia
+384:Urania
+385:Polyhymnia
+386:Erato
+387:Empusa
+388:Lilim
+389:Succubus
+390:Carmilla
+391:Hecate
+392:Lilith
+393:Anubis
+394:Set
+395:Reshep
+396:Tutu
+397:Horus
+398:Ra
+399:Minotaur
+400:Beast
+401:Death Mover
+402:Humbaba
+403:Arch Devil
+404:Behemoth
+405:Grizzly
+406:Dirty Bear
+407:Owlbear
+408:Bigfoot
+409:Yeti
+410:Orangadang
+411:Ifrit
+412:Shaytan
+413:Marid
+414:Flamberg
+415:Slust
+416:Agni
+417:Mythic Fox
+418:Ancient Fox
+419:Sky Fox
+420:Immortal Fox
+421:Heaven Fox
+422:White Fox
+423:Zwei Head
+424:Hydra
+425:Zmeu
+426:Amphisbaena
+427:Duo Inferno
+428:Yelbeghen
+429:Kill Rider
+430:Diabolos
+431:Scharfrichter
+432:Discoveruri
+433:Shogun
+434:Odin

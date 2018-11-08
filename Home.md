@@ -18,8 +18,6 @@ comb
 
 Curry- list of Curry effects
 
-Database_0
-
 DemoCheckBase
 
 DLC_Delivery_HelpDataBase- Info on DLC 

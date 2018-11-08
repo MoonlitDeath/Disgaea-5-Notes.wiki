@@ -1,0 +1,1 @@
+First 4 bytes are total entry numbers in the list, each entry is 12 bytes long, first 2 bytes of each are the number of floors needed to receive the rewards, next 2 bytes are the actual reward ID, rest are all 00 00

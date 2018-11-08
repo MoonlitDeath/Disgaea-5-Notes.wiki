@@ -379,3 +379,387 @@
 432:Discoveruri
 433:Shogun
 434:Odin
+
+Images-
+
+20:Awakened Killia
+30:Tyrant Killidia
+40:Seraphina
+50:Red Magnus
+60:Christo
+70:Usalia
+80:Awakened Usalia
+90:Cursed Usalia
+100:Zeroken
+110:Bloodis
+120:Goldion
+130:Majorita Demon General
+140:Majorita
+150:Void Dark
+160:Void
+170:Liezerota Dark
+180:Liezerota
+190:Usalia's Prinny
+200:Usalia's Father
+210:Usalia's Mother
+220:Panchos
+230:Seraphina's Father
+240:Asagi
+250:Logan Wrestler
+260:Geese Chimera
+270:hedler moth
+280:Erynder Z Shroom
+290:Izuna 9 Tails
+300:Drumdawn 2 Head Dragon
+310:Brave Bear
+320:Beheritas
+330:Nero
+340:Ignis
+350:Vint
+360:Graser
+370:Mundo
+380:Dark
+390:Pleinair
+400:Meaver
+410:Dark Bit
+420:Alfonzo
+430:Prinny Overlord
+440:Dark Killia
+450:Void Dark?
+460:Void Dark?
+470:Unique Dummy
+480:Unique Dummy
+490:Unique Dummy
+500:Seraphina Bunny
+510:Laharl
+520:Etna
+530:Flonne
+540:Sicily
+550:Girl Laharl
+560:Pleinair
+570:Valvatores
+580:Fenrich
+590:Artina
+600:Fuka
+610:Desco
+620:Eminel
+630:Nisa
+640:Mao
+650:Raspberyl
+660:Salvatore
+670:Almaz
+680:Sapphire
+690:Metallica
+700:Adell
+710:Rozalin
+720:Axel
+730:Zetta
+740:Pram
+750:Petta
+760:Overlord Priere
+770:Baal
+780:Pure Flonne
+790:Tyrant Valvatorez
+800:Sister Artina
+810:Dark Rozalin
+820:Ball Bit Red
+830:Ball Bit Blue
+840:Ball Bit Green
+850:Ball Bit Purple
+860:Helper Prinny 1
+870:Helper Prinny 2
+880:Helper Prinny 3
+890:Helper Prinny 4
+900:Helper Prinny 5
+910:Helper Prinny 6
+920:Helper Prinny 7
+930:Helper Prinny 8
+940:Helper Prinny 9
+950:Dummy
+960:Dummy
+970:Dummy
+980:Dummy
+990:Dummy
+1000:Dummy
+1010:Fighter
+1011:Warrior
+1012:Destroyer
+1013:Gladiator
+1014:Warlord
+1015:Battle Master
+1020:Lady Fighter
+1021:Lady Warrior
+1022:Valkyrie
+1023:Minerva Lass
+1024:Freya
+1025:Iron Maiden
+1030:Novice Skull
+1031:Good Skull
+1032:Trained Skull
+1033:Professional Skull
+1034:Master Skull
+1035:Ultimate Skull
+1040:Red Mage
+1041:Green Mage
+1042:Blue Mage
+1043:Star Mage
+1044:Prism Mage
+1045:Galaxy Mage
+1050:Fury Fatalist
+1051:Fight Artist
+1052:Champ of Fighters
+1053:Viper Fighter
+1054:Lethal Combatant
+1055:Boulevard Fighter
+1060:Wind Spinner
+1061:Thunder Fist
+1062:Storm Bringer
+1063:Sky Faller
+1064:Star Warrior
+1065:God Buster
+1070:Heretic
+1071:Zealot
+1072:Martyr
+1073:Pilgrim
+1074:Farvarshi
+1075:Anti-Messiah
+1080:Healer
+1081:Acolyte
+1082:Priest
+1083:Bishop
+1084:Cardinal
+1085:Saint
+1090:Thief
+1091:Rogue
+1092:Scout
+1093:Bandit
+1094:Trickster
+1095:Master Thief
+1100:Maid
+1101:Au Pair
+1102:Between Maid
+1103:Housekeeper
+1104:Governess
+1105:Maid-of-All-Work
+1110:Archer
+1111:Hunter
+1112:Shooter
+1113:Bow Master
+1114:Cupid
+1115:Freischutz
+1120:Gunner
+1121:Sniper
+1122:Outlaw
+1123:Hitman
+1124:Bullseye
+1125:Desperado
+1130:Genin
+1131:Chunin
+1132:Jounin
+1133:Oniwaban
+1134:Touryou
+1135:Shadow Master
+1140:Exorcist
+1141:Diabolist
+1142:Holy Swordswoman
+1143:Battle Maiden
+1144:Carnage Princess
+1145:Blade Master
+1150:Coral Knight
+1151:Onyx Knight
+1152:Emerald Knight
+1153:Sapphire Knight
+1154:Ruby Knight
+1155:Diamond Knight
+1160:Magic Knight
+1161:Dark Knight
+1162:Rune Knight
+1163:Mega Knight
+1164:Force Knight
+1165:Space Knight
+1170:Angel Page
+1171:Angel Squire
+1172:Angel Knight
+1173:Angel Baronet
+1174:Angel Champion
+1175:Angel Lord
+1180:Professor
+1181:Sophist
+1182:Gray Cells
+1183:Mad Parser
+1184:Alchemist
+1185:Mother Brain
+1190:Lightweight
+1191:Welterweight
+1192:Middleweight
+1193:Heavyweight
+1194:Gigatonweight
+1195:Bigbangweight
+1200:Pirate
+1201:Raider
+1202:Viking
+1203:Interceptor
+1204:Buccaneer
+1205:Jolly Roger
+1210:Genius
+1211:Sorceress
+1212:Sage
+1213:Philosopher
+1214:Cercatore
+1215:Fortuna
+1220:Devil Fencer
+1221:Abyss Blade
+1222:Shadow Knight
+1223:Demios
+1224:Blaze Ritter
+1225:Dark Paladin
+1230:Fake
+1231:Illusion
+1232:Mirage
+1233:Fantasm
+1234:TRUE
+1235:One-and-Only
+1240:Angel
+1241:Angel Cadet
+1242:Angel Soldier
+1243:Crusader
+1244:Avenger
+1245:Paladin
+1250:Hanakage
+1251:Yukikage
+1252:Hoshikage
+1253:Tsukikage
+1254:Sorakage
+1255:Master Kunoichi
+1260:Shaman
+1261:Witch Doctor
+1262:Necromancer
+1263:Dark Elder
+1264:Purgatory Oracle
+1265:Soul Invoker
+2010:Pvt. Prinny
+2011:Cpt. Prinny
+2012:Col. Prinny
+2013:Gen. Prinny
+2014:Prinny King
+2015:Prinny God
+2020:Imp
+2021:Mischief
+2022:Gremlin
+2023:Spandule
+2024:Idiot
+2025:Azazel
+2030:Petite Orc
+2031:Orc Captain
+2032:Head Orc
+2033:Orc Master
+2034:Orc King
+2035:Shadow Orc
+2040:Pvt. Rabbit
+2041:Cpl. Rabbit
+2042:Sgt. Rabbit
+2043:Lt. Rabbit
+2044:Col. Rabbit
+2045:Marshal Rabbit
+2050:Pixie
+2051:Fairy
+2052:Sylph
+2053:Dinasy
+2054:Nymph
+2055:Titania
+2060:Green Slime
+2061:Red Blob
+2062:Blue Gelatin
+2063:Ochre Jelly
+2064:Grey Ooze
+2065:Black Pudding
+2070:Catsaber
+2071:Warcat
+2072:Cait Sith
+2073:Grimalkin
+2074:Elbaccie
+2075:Lord Cat God
+2080:Mothman
+2081:Messenger
+2082:Watcher
+2083:Observer
+2084:Spy
+2085:Unknown
+2090:Zombie
+2091:Ghoul
+2092:Corpse
+2093:Ghast
+2094:Wight
+2095:Zombie King
+2100:Eryngi
+2101:Matango
+2102:Champinion
+2103:Fungus
+2104:Wonderspore
+2105:Eryndom
+2110:Alaraune
+2111:Nemophila
+2112:Pharbitis
+2113:Belladonna
+2114:Photinia
+2115:Parthenocissus
+2120:Nekomata
+2121:Pao Mao
+2122:Tailring
+2123:Cath Palug
+2124:Ovinig
+2125:Bastet
+2130:Clio
+2131:Euterpe
+2132:Thalia
+2133:Urania
+2134:Polyhymnia
+2135:Erato
+2140:Empusa
+2141:Lilim
+2142:Succubus
+2143:Carmilla
+2144:Hecate
+2145:Lilith
+2150:Anubis
+2151:Set
+2152:Reshep
+2153:Tutu
+2154:Horus
+2155:Ra
+2160:Minotaur
+2161:Beast
+2162:Death Mover
+2163:Humbaba
+2164:Arch Devil
+2165:Behemoth
+2170:Grizzly
+2171:Dirty Bear
+2172:Owlbear
+2173:Bigfoot
+2174:Yeti
+2175:Orangadang
+2180:Ifrit
+2181:Shaytan
+2182:Marid
+2183:Flamberg
+2184:Slust
+2185:Agni
+2190:Mythic Fox
+2191:Ancient Fox
+2192:Sky Fox
+2193:Immortal Fox
+2194:Heaven Fox
+2195:White Fox
+2200:Zwei Head
+2201:Hydra
+2202:Zmeu
+2203:Amphisbaena
+2204:Duo Inferno
+2205:Yelbeghen
+2210:Kill Rider
+2211:Diabolos
+2212:Scharfrichter
+2213:Discoveruri
+2214:Shogun
+2215:Odin

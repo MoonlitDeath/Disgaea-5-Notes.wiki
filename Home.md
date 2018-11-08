@@ -60,11 +60,11 @@ HABIT- Innocents
 
 HabitAffinity
 
-HOSPITAL- Hospital Rewards
+[Hospital](https://github.com/MoonlitDeath/Disgaea-5-Notes/wiki/Hospital)- Hospital Rewards
 
 item- Weapon/item info
 
-itemexchange
+[itemexchange](https://github.com/MoonlitDeath/Disgaea-5-Notes/wiki/itemexchange) Item World bonuses from NPC
 
 ItemGetSkillDataBase
 

@@ -1,0 +1,90 @@
+000A:War Demon
+000B:Destructive Power
+0028:Queen's Temper
+0029:Unrequited Love
+0032:Super Crush
+0033:Heart of a Leader
+003C:Tactician
+003D:Superlative Ally
+0046:Anti-Bully Aura
+0047:Precious People
+0064:Flowing Water
+0065:Underdog Bravery
+0078:Fighting Aura
+008C:Queen of Coffins
+0096:Endless Animosity
+00A0:Swift Strategy
+00F0:Main Character R.
+03F2:Wild Cry
+03FC:Assault Attack
+0406:Magic Bundle
+0410:Magic Moderation
+041A:Fury
+0424:Rapid Movement
+042E:Medical Heal
+0438:Expert Hands
+0442:Thief Skills
+044C:Efficient Work
+0456:Support Attack
+0460:Assist
+046A:Mirage
+0474:Bushido
+047E:Hero's Shield
+0488:Elemental Force
+0492:Angel Song
+049C:Medical Insertion
+04A6:Pro Tosser
+04B0:Acceleration Shot
+04BA:Mass Blaster
+04C4:Ripple Impact
+04CE:Unstable Settings
+07DA:Explosive Body
+07E4:Bullying
+07EE:Group Strategy
+07F8:Benefits of Gaea
+0802:Magic Creation
+080C:Gel Body
+0816:Weakening Aura
+0820:Spreading Miasma
+082A:Predation
+0834:Shroom Power
+083E:Sweet Aroma
+0848:Final Blow
+0852:Lovely Song
+085C:Sexy Aura
+0866:Evil Eye
+0870:Greedy Disposition
+087A:Rage Charge
+0884:Anti-Element
+088E:Good Fortune
+0898:Twin Heads
+08A2:Immortal Body
+1771:Overlord's Dignity (Male)
+1775:Sadistic
+1779:Love Field
+177D:Li'l Sis Aura
+1781:Overlord's Dignity (Female)
+1785:Idol Assist
+1789:Angel Protection
+1790:Absorption
+1794:Tyrant's Slave
+1798:Angel Glitter
+179C:Dream Girl
+17A0:Final Boss Setting
+17A4:Death Spell
+17A8:Nippon Ichi
+17AC:Flame Haze
+17B2:Live Experiment
+17B6:Hello Throw
+17BA:G Master
+17BE:Hero's Proof
+17C2:Robust
+17CA:Cursed Dance
+17C6:Swamp Witch
+17D0:Indomitable Fist
+17D4:Queen Glitter
+17D8:Obvious Tendency
+17DC:Badass Overlord
+17E0:Punishing Prophecy
+17E4:Badass Daughter
+17E8:Bundle Attack

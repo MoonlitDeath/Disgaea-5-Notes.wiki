@@ -15,7 +15,7 @@ In this example, she has 79 Attack, so over on cheat engine under the value sett
 
 5- Now leave cheat engine untouched and go back in game and equip your character with something that changes their attack. 
 !https://i.imgur.com/X9OYzKp.jpg!
-She now has 82 attack, so let's go back into Cheat Engine and delete 79 under value, and put 82 and select Next Scan. You may end up with too many results again so many need to change the value a 3rd time using the same method and doing Next Scan again, but in this example, we now have this-
+She now has 82 attack, so let's go back into Cheat Engine and delete 79 under value, and put 82 and select Next Scan. You may end up with too many results again so may need to change the value a 3rd time using the same method and doing Next Scan again, but in this example, we now have this-
 !https://i.imgur.com/f32xefu.jpg!
 Those green letters are what we are looking for, those are her values. Now right click on that number and select 'Browse this memory region'. You should see something like this in a new window:
 !https://i.imgur.com/Rfk1kBl.jpg!

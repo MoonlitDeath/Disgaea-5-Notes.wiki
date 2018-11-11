@@ -11,7 +11,7 @@ Anyways...
 Here's how she looks-
 !https://i.imgur.com/HqxCE8p.jpg!
 
-In this example, she has 79 Attack, so over on cheat engine under the value setting, let's type in 79 (check under the value bar and make sure Scan Type is Exact Value and Value Type is '8 Bytes') and the select First Scan. This will take a few seconds so let it finish. When its done, you're likely to find thousands of results, only 1 is the on we are looking for. 
+In this example, she has 79 Attack, so over on cheat engine under the value setting, let's type in 79 (check under the value bar and make sure Scan Type is Exact Value and Value Type is '8 Bytes') and the select First Scan. This will take a few seconds so let it finish. When its done, you're likely to find thousands of results, only 1 is the one we are looking for. 
 
 5- Now leave cheat engine untouched and go back in game and equip your character with something that changes their attack. 
 !https://i.imgur.com/X9OYzKp.jpg!

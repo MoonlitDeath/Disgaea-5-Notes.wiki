@@ -1,6 +1,6 @@
 My save if you want to copy some of the characters over is "Here":https://drive.google.com/file/d/1-yy8gfSIT_-UbsP8Z0ZXyagUzhMDEahM/view
 
-So in this guide, I will show you how to add different characters to your team using Cheat Engine. This can be used on any enemy character in the game, from bosses to Item Gods and so on. Keep in mind though that even though most characters work fine, there are a couple of them like Mr. Egg that can't attack normally (he freezes the game when attacking normally and turns into a cat when trying to change his colors, then crashes the game too anyways lol) But most other characters like Baal, Darkdeath, and yes Lieze (both versions) work fine for the most part. 
+So in this guide, I will show you how to add different characters to your team using Cheat Engine. This can be used on any enemy character in the game, from bosses to Item Gods and so on. Keep in mind though that even though most characters work fine, there are a couple of them like Mr. Egg that can't attack normally (he freezes the game when attacking normally and turns into a cat when trying to change his colors, then crashes the game too anyways lol) But almost all the other characters like Baal, Darkdeath, and yes Lieze (both versions) work fine for the most part. 
 
 Anyways...
 1- Get Cheat Engine here- https://www.cheatengine.org/

@@ -41,6 +41,20 @@
 008D:Thiassi
 008E:Muspell
 
+Fist Magichange-
+Gel Gloves- Sludge
+Rotten Gloves- Undead
+Bitey Punch- Bear
+Usalia Fists- Usalia
+Bitey Punch- Brave
+Gel Gloves XL- Sludge double magichange
+Rotten Fists XL- Undead double magichange
+Bitey Punch XL- Bear double magichange
+Usalia Fists XL- Usalia double magichange
+Bitey Punch XL- Brave double magichange
+Death Beast Fist- bear + undead
+Death Beast Fist- Brave + undead
+
 [=== Fun Weapons [Fists] ===]
 044D:TV
 044E:Watermelon
@@ -96,6 +110,20 @@
 00F3:Fire Runeblade
 00F4:Wind Runeblade
 00F5:Ice Runeblade
+
+Magichange swords-
+Prinny Sword- prinny
+Usanagi Sword- Rabbit
+Dragzwei- Twin Dragon
+Dragzwei- Drumdawn
+*Usanagi Undead- Rabbit Corpse
+*Dragzwei- Twin Dragon Corpse
+Prinny Sword XL- Prinny double magichange
+Usanagi Sword XL- Rabbit double magichange
+Dragzwei XL- Twin Dragon double magichange
+Dragzwei XL- Drumdawn double magichange
+*Usanagi Undead XL- Rabbit undead double magichange
+*Dragzwei Undead XL- Twin Dragon double magichange
 
 [=== Fun Weapons (Swords) ===]
 0450:Tennis Racket

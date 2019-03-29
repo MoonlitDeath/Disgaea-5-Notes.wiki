@@ -138,6 +138,9 @@ Trophy Shop
 ID      |SPRITE/VOICE|UNKNOWN   |DIRECTION  |X CORD    |UNKNOWN |FUNCTION   |ICON
 
 
+4. Skills-
+
+The actual animation itself is bound to a particular skill ID. To be exact, the script that is run for some skill with ID X is script ID 12000000 + X. So Triple Strike, a skill with ID 101, will run script 12000101. I have confirmed this by unpacking the Script.dat table, swapping scripts 12000101 and 12000106 (Big Bang), and repacking. As expected, using Triple Strike will then play Big Bang's animation. The targets will be the same targets that would normally be hit by Triple Strike, though: the animation and targeting systems appear completely independent. My assumption is that the targeting process passes a list of targets to the script for use in the animation. Additionally, the script is what handles the final character positions (among other things), so Triple Strike with Big Bang's script will NOT knock back the selected target.
 
 
 

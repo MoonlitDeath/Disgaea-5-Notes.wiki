@@ -143,4 +143,19 @@ ID      |SPRITE/VOICE|UNKNOWN   |DIRECTION  |X CORD    |UNKNOWN |FUNCTION   |ICO
 The actual animation itself is bound to a particular skill ID. To be exact, the script that is run for some skill with ID X is script ID 12000000 + X. So Triple Strike, a skill with ID 101, will run script 12000101. I have confirmed this by unpacking the Script.dat table, swapping scripts 12000101 and 12000106 (Big Bang), and repacking. As expected, using Triple Strike will then play Big Bang's animation. The targets will be the same targets that would normally be hit by Triple Strike, though: the animation and targeting systems appear completely independent. My assumption is that the targeting process passes a list of targets to the script for use in the animation. Additionally, the script is what handles the final character positions (among other things), so Triple Strike with Big Bang's script will NOT knock back the selected target.
 
 
+5. Overload Scripts-
+
+Unlike skills, the event each overload calls is specified by the last 4 bytes of its entry in overlordskill.dat. 
+So Sinful Snatcher (which is in the game but unused) apparently calls script 16100900, which appears to exist but doesn't actually seem to do anything.
+
+6- Tyrant Valvatorez-
+
+The first thing I'm going to do is point out that even if you recruit Tyrant Valvatorez, EVERYTHING special about him is contigent on actually having his unique 3-turn Overload activated: he doesn't get the "resurrect doods" passive ability. 
+He does not have access to Valvatorez's skills (though they are learned), and although he does have the Tyrant skills, 
+he cannot use them unless he has activated his overload (during which, the resurrect thing works fine). Furthermore, 
+if Tyrant Valvatorez goes into overload, at the end of it or clearing the stage, he will be reverted back to normal Valvatorez. 
+So, there's that. Which sucks, a lot. However, you can give him someone else's Overload (through the Assembly + postgame, such as Izuna's) and it'll work fine. I'm pretty sure they just straight-up copy-pasted Valvatorez into a new unit and changed his portrait/sprite, everything special is in the Overload.
+
+However, yeah, all that is garbage. But what you can do is teach Valvatorez his Overload as a normal skill, which'll just let you use it on demand (and not take up a turn). 
+find a scroll you don't want or need, and edit the ID of the skill using Cheat Engine to the ID of Val's Overload. This skill is unique to Valvatorez and will cast his current overload on himself (..so if you do it with Comet Disaster, he'll self-cast CD but it'll Miss) - all Overloads have a skill version but it's buggy if that character doesn't actually have that Overload equipped. From there, just teach it to Valvatorez, then in battle just cast it. It'll still only last 3 turns (even though you won't be in Revenge or have the Transformation particles), but you can reuse it when it wears off, it'll let him resurrect dead people, it'll let him use his special skills, etc.
 
